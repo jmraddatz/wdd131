@@ -35,11 +35,23 @@ const products = [
 
 const element = document.querySelector("#product");
 
-products.forEach(product => {
-    const option = document.createElement("option");
+if (element) {
+    products.forEach(product => {
+        const option = document.createElement("option");
 
-    option.value = product.id;
-    option.textContent = product.name;
+        option.value = product.id;
+        option.textContent = product.name;
 
-    element.appendChild(option);
-})
+        element.appendChild(option);
+    })
+}
+
+let count = localStorage.getItem("currentCount");
+
+if (count == null) {
+    count = 0;
+}
+count++;
+
+localStorage.setItem("currentCount", count);
+document.querySelector("#reviewCount").textContent = count;
