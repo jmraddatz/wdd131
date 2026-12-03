@@ -215,6 +215,7 @@ input[type="checkbox"] {
 
 /* Review form */
 
-h2 {
+h2,
+p {
     text-align: center;
 }
