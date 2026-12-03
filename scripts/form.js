@@ -46,12 +46,16 @@ if (element) {
     })
 }
 
-let count = localStorage.getItem("currentCount");
+const reviewCount = document.querySelector("#reviewCount");
 
-if (count == null) {
-    count = 0;
+if (reviewCount) {
+    let count = localStorage.getItem("currentCount");
+
+    if (count == null) {
+        count = 0;
+    }
+    count++;
+
+    localStorage.setItem("currentCount", count);
+    document.querySelector("#reviewCount").textContent = count;
 }
-count++;
-
-localStorage.setItem("currentCount", count);
-document.querySelector("#reviewCount").textContent = count;
