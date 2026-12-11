@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Guide to Force Combat | Leave A Review</title>
+    <meta name="description"
+        content="This page allows for people to leave feedback on the website, its contents, or anything else they would like to share.">
+    <meta name="author" content="Makay Raddatz">
+    <link rel="stylesheet" href="styles/force.css">
+    <script src="scripts/force.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <img src="images/logo.svg" alt="Book Logo" width="90">
+        <h1>A Guide to Force Combat</h1>
+        <button id="hamButton">
+            <span id="hamburger">☰</span>
+            <img id="sabers" src="images/light-sabers.svg" alt="crossed lightsabers" width="45px">
+        </button>
+        <ul id="menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="users.html">Lightsaber Forms</a></li>
+            <li><a href="crystals.html">Kyber Crystals</a></li>
+            <li><a href="review.html">Leave A Review</a></li>
+        </ul>
+    </header>
+    <main class="form">
+        <h2>We would love to know how we can improve</h2>
+        <form action="confirmation.html" method="get">
+            <div class="name">
+                <label>First and Last Name*
+                    <input type="text" id="name" name="name" required>
+                </label>
+            </div>
+            <div class="purpose">
+                <h3>Why would you like to leave a review?</h3>
+                <label><input type="checkbox" id="comment" name="purpose">Comment on the website</label>
+                <label><input type="checkbox" id="include" name="purpose">Recommend additional content</label>
+                <label><input type="checkbox" id="remove" name="purpose">Recommend information to be removed</label>
+                <label><input type="checkbox" id="other" name="purpose">Other</label>
+            </div>
+            <div class="text">
+                <label>What do you want to say?*
+                    <textarea name="review" id="review" rows="10" required></textarea>
+                </label>
+            </div>
+            <div class="submit">
+                <input type="submit" value="Send Review">
+            </div>
+        </form>
+    </main>
+    <footer>
+        <p>©<span id="currentyear"></span> | WDD 131 Project | Makay Raddatz </p>
+        <p>Last Updated: <span id="lastModified"></span></p>
+    </footer>
+</body>
+
+</html>
